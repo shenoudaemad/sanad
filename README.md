@@ -2,7 +2,10 @@
 
 **sanad is a drop-in replacement for GNU Make that decides what to rebuild from file content hashes instead of timestamps.** It reads your existing `Makefile` unchanged, so switching is `make` → `sanad`.
 
-We compete with GNU Make. Below: what we do better, with measured numbers, and where we are behind.
+We compete with GNU Make: the established build tool most projects already rely on. GNU Make is open
+source (GPLv3) and we are not claiming otherwise - what we do differently is decide from content hashes
+instead of timestamps, and we are slower to adopt the exotic corners of the language. Below: what we do
+better, with measured numbers, and where we are behind.
 
 ```
 $ sanad -C lib          # same Makefile, same outputs, hash-based decisions
